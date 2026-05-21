@@ -187,4 +187,4 @@ with gr.Blocks(title="نظام التشخيص الطبي الخبير - خالد
 if __name__ == "__main__":
     # رندر يمرر المنفذ ديناميكياً عبر متغير البيئة PORT، وإذا لم يجد يتم التوجيه للمنفذ الافتراضي 7860
     server_port = int(os.environ.get("PORT", 7860))
-    demo.launch(server_name="0.0.0.0", server_port=server_port, theme=gr.themes.Soft(), css=custom_theme_css)
+    
